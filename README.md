@@ -1,3 +1,4 @@
+
 # 🛒 Amazon Clone Project
 
 An Amazon-inspired e-commerce front-end clone built for **practice purposes** as a **first-year engineering student project**.  
@@ -55,6 +56,8 @@ This project was created to:
 
 ## 📷 Screenshots
 
+
+<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/a2fd5c59-f387-44c1-9a91-dbf48e2910a2" />
 <img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/af841d22-7353-4744-8ae7-88c23ece243c" />
 <img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/a653dfce-8302-424a-bd76-a3792c4fb265" />
 
