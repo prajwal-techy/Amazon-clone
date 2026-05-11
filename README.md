@@ -1,7 +1,7 @@
 # 🛒 Amazon Clone Project
 
 An Amazon-inspired e-commerce front-end clone built for **practice purposes** as a **first-year engineering student project**.  
-This project replicates the look and feel of Amazon’s homepage, product categories, and footer sections using **HTML, CSS, and JavaScript**.
+This project replicates the look and feel of Amazon’s homepage, product categories, and footer sections using **HTML, CSS**.
 
 ---
 
@@ -31,8 +31,7 @@ This project replicates the look and feel of Amazon’s homepage, product catego
 ## 🛠️ Tech Stack
 
 - **HTML5** – for structure  
-- **CSS3** – for styling and layout  
-- **JavaScript (basic)** – for interactivity  
+- **CSS3** – for styling and layout   
 - **GitHub Pages** – for hosting the project online  
 
 ---
@@ -40,7 +39,7 @@ This project replicates the look and feel of Amazon’s homepage, product catego
 ## 🚀 Live Demo
 
 Check out the project hosted on GitHub Pages:  
-👉 [Amazon Clone](https://prajwal-techy.github.io)
+👉 [Amazon Clone](https://prajwal-techy.github.io/Amazon-clone/)
 
 ---
 
@@ -60,14 +59,8 @@ This project was created to:
 <img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/a653dfce-8302-424a-bd76-a3792c4fb265" />
 
 
-## 📖 Lessons Learned
 
-- How to structure a webpage using semantic HTML.  
-- Styling complex layouts with CSS Grid and Flexbox.  
-- Hosting and deploying projects using GitHub Pages.  
-- Importance of clean, reusable code and organized file structure.
 
----
 
 ## 🔮 Future Improvements
 
@@ -81,8 +74,8 @@ This project was created to:
 ## 👨‍💻 Author
 
 **Prajwal**  
-First-Year Engineering Student | Aspiring Web Developer  
-📫 Reach me at: [Your Email or LinkedIn]
+First-Year Engineering Student 
+📫 Reach me at: prajwalmaithri08@gmail.com
 
 ---
 
